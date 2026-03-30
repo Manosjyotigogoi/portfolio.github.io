@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion';
+﻿import { motion, useInView } from 'framer-motion';
 import { useRef, useState } from 'react';
 
 const socials = [
@@ -67,7 +67,7 @@ export default function Contact() {
       {/* Top line */}
       <div className="absolute top-0 left-0 w-full h-px" style={{ background: 'linear-gradient(90deg, transparent, var(--color-pink)50, var(--color-sky)50, transparent)' }} />
 
-      <div className="section-inner" style={{ maxWidth: '1000px' }}>
+      <div className="section-inner mt-20" style={{ maxWidth: '1000px' }}>
         <motion.div
           className="text-center mb-16"
           initial={{ opacity: 0, y: 30 }}
@@ -83,7 +83,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid md:grid-cols-2 gap-10 lg:gap-12 mb-8">
           {/* Contact Form */}
           <motion.form
             onSubmit={handleSubmit}
@@ -155,14 +155,14 @@ export default function Contact() {
                   <>
                     Message Sent!
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                      <path d="M3 8l3.5 3.5L13 4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M3 8l3.5 3.5L13 4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </>
                 ) : (
                   <>
                     Send Message
                     <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                      <path d="M2 8h12M8 3l5 5-5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+                      <path d="M2 8h12M8 3l5 5-5 5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </>
                 )}
@@ -172,7 +172,7 @@ export default function Contact() {
 
           {/* Social Links */}
           <motion.div
-            className="flex flex-col justify-between"
+            className="flex flex-col gap-32"
             initial={{ opacity: 0, x: 30 }}
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.4 }}
@@ -227,8 +227,8 @@ export default function Contact() {
             >
               <div className="w-8 h-8 rounded-full flex items-center justify-center shrink-0" style={{ background: 'var(--color-pink-light)' }}>
                 <svg width="14" height="14" viewBox="0 0 14 14" fill="none" style={{ color: 'var(--color-pink)' }}>
-                  <path d="M7 1C4.8 1 3 2.8 3 5c0 3.5 4 8 4 8s4-4.5 4-8c0-2.2-1.8-4-4-4z" stroke="currentColor" strokeWidth="1.2" fill="none"/>
-                  <circle cx="7" cy="5" r="1.2" fill="currentColor"/>
+                  <path d="M7 1C4.8 1 3 2.8 3 5c0 3.5 4 8 4 8s4-4.5 4-8c0-2.2-1.8-4-4-4z" stroke="currentColor" strokeWidth="1.2" fill="none" />
+                  <circle cx="7" cy="5" r="1.2" fill="currentColor" />
                 </svg>
               </div>
               <div>
@@ -241,7 +241,7 @@ export default function Contact() {
 
         {/* Footer */}
         <motion.div
-          className="mt-20 pt-8 text-center"
+          className="mt-6 pt-8 text-center gap-6"
           style={{ borderTop: '1px solid var(--color-border)' }}
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}

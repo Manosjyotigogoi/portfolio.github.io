@@ -1,4 +1,4 @@
-import { motion, useInView } from 'framer-motion';
+﻿import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 
 const tags = ['SVM', 'MLP Neural Network', 'Python', 'scikit-learn', 'Pattern Recognition'];
